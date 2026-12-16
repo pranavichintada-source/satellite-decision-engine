@@ -1,4 +1,4 @@
-# Satellite Collision Decision Engine 🚀
+# Satellite Collision Decision Engine
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue)
 ![Status](https://img.shields.io/badge/Status-Active-success)
@@ -8,7 +8,7 @@ An uncertainty-aware decision engine that recommends optimal satellite maneuvers
 
 ---
 
-## ⚡ What this project does
+## What this project does
 
 Instead of just detecting collisions, this system answers a more important question:
 
@@ -48,7 +48,7 @@ Given two satellites on a potential collision path, the system:
 
 ---
 
-## 🌍 Real-Data Demo 
+## Real-Data Demo 
 
 This project now includes a **real orbital data demo**:
 
@@ -60,12 +60,12 @@ This project now includes a **real orbital data demo**:
 - Outputs a recommended action + alternative
 
 This bridges the gap between:
-- prototype simulation ✔  
-- real-world orbital data ✔  
+- prototype simulation 
+- real-world orbital data 
 
 ---
 
-## 📊 Example Output
+## Example Output
 
 ### Synthetic Decision Engine
 
@@ -96,7 +96,7 @@ Confidence: Medium
 ---
 
 
-🧱 Project Structure
+Project Structure
 satellite-decision-engine/
 ├── main.py                # Entry point
 ├── models.py              # Data models
@@ -112,7 +112,7 @@ satellite-decision-engine/
 ---
 
 
-🧪 How it works
+How it works
 Load a scenario (synthetic or real)
 Simulate satellite motion
 Detect closest approach
@@ -128,12 +128,12 @@ Recommend optimal decision
 ---
 
 
-⚠️ Assumptions (Prototype)
+Assumptions (Prototype)
 Simplified 2D motion for synthetic simulation
 Basic maneuver modeling (velocity adjustments)
 Simplified fuel and risk models
 Controlled conjunction scenarios for demo purposes
-🔮 Future Improvements
+Future Improvements
 Full orbital mechanics integration
 Multi-satellite conflict handling
 Real-time data ingestion pipelines
@@ -145,14 +145,14 @@ Mission-level optimization over time
 ---
 
 
-🚀 How to run
+How to run
 python main.py
 
 
 ---
 
 
-📖 Citation and Attribution
+Citation and Attribution
 
 If you use this project in research, presentations, or derivative work, please reference this repository.
 
